@@ -1505,13 +1505,13 @@
   "NextName": "Accra",
   "Schengen": "N",
   "FlightType": "J",
-  "Flight": "SN295",
+  "Flight": "SN295A",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
   "A_D": "D",
-  "GateZone": "T",
-  "GateNumber": "74",
-  "GateStartTime": "1005"
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
  },
  {
   "Date": "01-12-2026",
@@ -1681,7 +1681,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "14",
-  "GateStartTime": "1015"
+  "GateStartTime": "1211"
  },
  {
   "Date": "01-12-2026",
@@ -1698,7 +1698,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "48",
-  "GateStartTime": "1100"
+  "GateStartTime": "1201"
  },
  {
   "Date": "01-12-2026",
@@ -1715,7 +1715,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "1205"
+  "GateStartTime": "1223"
  },
  {
   "Date": "01-12-2026",
@@ -1732,7 +1732,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "27",
-  "GateStartTime": "1200"
+  "GateStartTime": "1204"
  },
  {
   "Date": "01-12-2026",
@@ -1749,7 +1749,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "11",
-  "GateStartTime": "1126"
+  "GateStartTime": "1210"
  },
  {
   "Date": "01-12-2026",
@@ -1766,7 +1766,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "31",
-  "GateStartTime": "1235"
+  "GateStartTime": "1227"
  },
  {
   "Date": "01-12-2026",
@@ -1783,7 +1783,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "60",
-  "GateStartTime": "1200"
+  "GateStartTime": "1319"
  },
  {
   "Date": "01-12-2026",
@@ -1800,7 +1800,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "50",
-  "GateStartTime": "1200"
+  "GateStartTime": "1308"
  },
  {
   "Date": "01-12-2026",
@@ -1817,7 +1817,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "15",
-  "GateStartTime": "1305"
+  "GateStartTime": "1250"
  },
  {
   "Date": "01-12-2026",
@@ -1834,7 +1834,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "42",
-  "GateStartTime": "1315"
+  "GateStartTime": "1317"
  },
  {
   "Date": "01-12-2026",
@@ -1851,7 +1851,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "40",
-  "GateStartTime": "1315"
+  "GateStartTime": "1331"
  },
  {
   "Date": "01-12-2026",
@@ -1868,7 +1868,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "47",
-  "GateStartTime": "1320"
+  "GateStartTime": "1319"
  },
  {
   "Date": "01-12-2026",
@@ -1885,7 +1885,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "46",
-  "GateStartTime": "1225"
+  "GateStartTime": "1333"
  },
  {
   "Date": "01-12-2026",
@@ -1902,7 +1902,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "43",
-  "GateStartTime": "1330"
+  "GateStartTime": "1334"
  },
  {
   "Date": "01-12-2026",
@@ -1919,7 +1919,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "58",
-  "GateStartTime": "1330"
+  "GateStartTime": "1337"
  },
  {
   "Date": "01-12-2026",
@@ -1936,7 +1936,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "59",
-  "GateStartTime": "1335"
+  "GateStartTime": "1336"
  },
  {
   "Date": "01-12-2026",
@@ -1953,7 +1953,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "5",
-  "GateStartTime": "1340"
+  "GateStartTime": "1326"
  },
  {
   "Date": "01-12-2026",
@@ -1987,7 +1987,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "7",
-  "GateStartTime": "1405"
+  "GateStartTime": "1356"
  },
  {
   "Date": "01-12-2026",
@@ -2004,7 +2004,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "31",
-  "GateStartTime": "1320"
+  "GateStartTime": "1330"
  },
  {
   "Date": "01-12-2026",
@@ -2021,7 +2021,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "48",
-  "GateStartTime": "1405"
+  "GateStartTime": "1346"
  },
  {
   "Date": "01-12-2026",
@@ -2038,7 +2038,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "56",
-  "GateStartTime": "1415"
+  "GateStartTime": "1317"
  },
  {
   "Date": "01-12-2026",
@@ -2055,75 +2055,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "53",
-  "GateStartTime": "1415"
- },
- {
-  "Date": "01-12-2026",
-  "Time": "1500",
-  "Dest": "AMS",
-  "DestName": "Amsterdam",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "T0F020",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "28",
-  "GateStartTime": "1325"
- },
- {
-  "Date": "01-12-2026",
-  "Time": "1500",
-  "Dest": "BKK",
-  "DestName": "Bangkok",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "N",
-  "FlightType": "J",
-  "Flight": "T0F022",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "B",
-  "GateNumber": "1",
-  "GateStartTime": "1325"
- },
- {
-  "Date": "01-12-2026",
-  "Time": "1500",
-  "Dest": "AMS",
-  "DestName": "Amsterdam",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "T0F081",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "30",
-  "GateStartTime": "0000"
- },
- {
-  "Date": "01-12-2026",
-  "Time": "1500",
-  "Dest": "AMS",
-  "DestName": "Amsterdam",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "T0F082",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "30",
-  "GateStartTime": "0000"
+  "GateStartTime": "1315"
  },
  {
   "Date": "01-12-2026",
@@ -2140,7 +2072,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "1420"
+  "GateStartTime": "1328"
  },
  {
   "Date": "01-12-2026",
@@ -2156,7 +2088,7 @@
   "Airline": "SAS",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "47",
+  "GateNumber": "63",
   "GateStartTime": "1425"
  },
  {
@@ -2174,7 +2106,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "49",
-  "GateStartTime": "1425"
+  "GateStartTime": "1339"
  },
  {
   "Date": "01-12-2026",
@@ -2190,8 +2122,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "55",
-  "GateStartTime": "1435"
+  "GateNumber": "51",
+  "GateStartTime": "1346"
  },
  {
   "Date": "01-12-2026",
@@ -2208,7 +2140,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "54",
-  "GateStartTime": "1435"
+  "GateStartTime": "1336"
  },
  {
   "Date": "01-12-2026",
@@ -2225,7 +2157,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "32",
-  "GateStartTime": "1455"
+  "GateStartTime": "1355"
  },
  {
   "Date": "01-12-2026",
@@ -2242,7 +2174,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "64",
-  "GateStartTime": "1505"
+  "GateStartTime": "1405"
  },
  {
   "Date": "01-12-2026",
@@ -2292,8 +2224,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "63",
-  "GateStartTime": "1540"
+  "GateNumber": "67",
+  "GateStartTime": "1440"
  },
  {
   "Date": "01-12-2026",
@@ -2309,7 +2241,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "51",
+  "GateNumber": "60",
   "GateStartTime": "1540"
  },
  {
@@ -2327,7 +2259,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "44",
-  "GateStartTime": "1540"
+  "GateStartTime": "1440"
  },
  {
   "Date": "01-12-2026",
@@ -2396,6 +2328,74 @@
   "GateZone": "B",
   "GateNumber": "11",
   "GateStartTime": "1610"
+ },
+ {
+  "Date": "01-12-2026",
+  "Time": "1700",
+  "Dest": "AMS",
+  "DestName": "Amsterdam",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "T0F020",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "A",
+  "GateNumber": "28",
+  "GateStartTime": "1525"
+ },
+ {
+  "Date": "01-12-2026",
+  "Time": "1700",
+  "Dest": "BKK",
+  "DestName": "Bangkok",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "N",
+  "FlightType": "J",
+  "Flight": "T0F022",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "B",
+  "GateNumber": "1",
+  "GateStartTime": "1525"
+ },
+ {
+  "Date": "01-12-2026",
+  "Time": "1700",
+  "Dest": "AMS",
+  "DestName": "Amsterdam",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "T0F081",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "A",
+  "GateNumber": "30",
+  "GateStartTime": "0000"
+ },
+ {
+  "Date": "01-12-2026",
+  "Time": "1700",
+  "Dest": "AMS",
+  "DestName": "Amsterdam",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "T0F082",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "A",
+  "GateNumber": "30",
+  "GateStartTime": "0000"
  },
  {
   "Date": "01-12-2026",
@@ -2802,7 +2802,7 @@
   "Airline": "LOT Polish Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "46",
+  "GateNumber": "62",
   "GateStartTime": "1855"
  },
  {
@@ -3159,7 +3159,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "62",
+  "GateNumber": "46",
   "GateStartTime": "2020"
  },
  {
@@ -3483,7 +3483,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "0600"
+  "GateStartTime": "0500"
  },
  {
   "Date": "02-12-2026",
@@ -3720,7 +3720,7 @@
   "Airline": "EasyJet Europe",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "34",
+  "GateNumber": "60",
   "GateStartTime": "0840"
  },
  {
@@ -4332,7 +4332,7 @@
   "Airline": "Croatia Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "35",
+  "GateNumber": "57",
   "GateStartTime": "1000"
  },
  {
@@ -4451,7 +4451,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "39",
+  "GateNumber": "36",
   "GateStartTime": "1025"
  },
  {
@@ -4468,7 +4468,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "36",
+  "GateNumber": "42",
   "GateStartTime": "1025"
  },
  {
@@ -4519,7 +4519,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "34",
+  "GateNumber": "48",
   "GateStartTime": "1025"
  },
  {
@@ -4587,7 +4587,7 @@
   "Airline": "AEGEAN",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "48",
+  "GateNumber": "58",
   "GateStartTime": "1040"
  },
  {
@@ -4655,7 +4655,7 @@
   "Airline": "Turkish Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "17",
+  "GateNumber": "30",
   "GateStartTime": "1050"
  },
  {
@@ -4961,7 +4961,7 @@
   "Airline": "LOT Polish Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "45",
+  "GateNumber": "57",
   "GateStartTime": "1245"
  },
  {
@@ -4978,7 +4978,7 @@
   "Airline": "Transavia Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "38",
+  "GateNumber": "34",
   "GateStartTime": "1255"
  },
  {
@@ -5182,7 +5182,7 @@
   "Airline": "KLM",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "59",
+  "GateNumber": "63",
   "GateStartTime": "1400"
  },
  {
@@ -5233,7 +5233,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "68",
+  "GateNumber": "58",
   "GateStartTime": "1405"
  },
  {
@@ -5267,7 +5267,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "66",
+  "GateNumber": "62",
   "GateStartTime": "1415"
  },
  {
@@ -5318,7 +5318,7 @@
   "Airline": "SAS",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "63",
+  "GateNumber": "59",
   "GateStartTime": "1425"
  },
  {
@@ -5403,8 +5403,8 @@
   "Airline": "Transavia Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "60",
-  "GateStartTime": "1345"
+  "GateNumber": "38",
+  "GateStartTime": "1445"
  },
  {
   "Date": "02-12-2026",
@@ -5539,7 +5539,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "46",
+  "GateNumber": "58",
   "GateStartTime": "1540"
  },
  {
@@ -5556,7 +5556,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "62",
+  "GateNumber": "54",
   "GateStartTime": "1540"
  },
  {
@@ -5590,7 +5590,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "40",
+  "GateNumber": "46",
   "GateStartTime": "1545"
  },
  {
@@ -5675,7 +5675,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "54",
+  "GateNumber": "62",
   "GateStartTime": "1620"
  },
  {
@@ -5896,7 +5896,7 @@
   "Airline": "Air Europa",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "60",
+  "GateNumber": "58",
   "GateStartTime": "1810"
  },
  {
@@ -5947,7 +5947,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "58",
+  "GateNumber": "60",
   "GateStartTime": "1820"
  },
  {
@@ -6304,7 +6304,7 @@
   "Airline": "Air Congo",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "10",
+  "GateNumber": "14",
   "GateStartTime": "1900"
  },
  {
@@ -6627,7 +6627,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "14",
+  "GateNumber": "34",
   "GateStartTime": "2030"
  },
  {
@@ -6865,7 +6865,7 @@
   "Airline": "Transavia Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "34",
+  "GateNumber": "60",
   "GateStartTime": "0550"
  },
  {
@@ -7256,8 +7256,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "36",
-  "GateStartTime": "0855"
+  "GateNumber": "59",
+  "GateStartTime": "0755"
  },
  {
   "Date": "03-12-2026",
@@ -27424,6 +27424,23 @@
  {
   "Date": "09-12-2026",
   "Time": "0705",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "09-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -28419,6 +28436,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "09-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -29803,6 +29837,23 @@
  },
  {
   "Date": "09-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "09-12-2026",
   "Time": "1915",
   "Dest": "CPH",
   "DestName": "Copenhagen",
@@ -30824,6 +30875,23 @@
  {
   "Date": "10-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "10-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -31785,6 +31853,23 @@
   "Flight": "SN3771",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "10-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -33237,6 +33322,23 @@
  },
  {
   "Date": "10-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "10-12-2026",
   "Time": "1915",
   "Dest": "CPH",
   "DestName": "Copenhagen",
@@ -34445,6 +34547,23 @@
  {
   "Date": "11-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "11-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -35474,6 +35593,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "11-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -37028,6 +37164,23 @@
  },
  {
   "Date": "11-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "11-12-2026",
   "Time": "1915",
   "Dest": "ADB",
   "DestName": "Izmir",
@@ -37939,6 +38092,23 @@
   "Flight": "SN3631",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "12-12-2026",
+  "Time": "0635",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -39044,6 +39214,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "12-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -40292,6 +40479,23 @@
  },
  {
   "Date": "12-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "12-12-2026",
   "Time": "1930",
   "Dest": "NDR",
   "DestName": "Nador",
@@ -40948,6 +41152,23 @@
   "Flight": "SN3245",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "13-12-2026",
+  "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -41849,6 +42070,23 @@
   "Flight": "HO1660",
   "AirlineCode": "HO",
   "Airline": "Juneyao Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "13-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -43387,6 +43625,23 @@
  {
   "Date": "13-12-2026",
   "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "13-12-2026",
+  "Time": "1910",
   "Dest": "MUC",
   "DestName": "Munich",
   "Next": "",
@@ -44492,6 +44747,23 @@
  {
   "Date": "14-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "14-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -45504,6 +45776,23 @@
   "Flight": "XY962",
   "AirlineCode": "XY",
   "Airline": "Flynas",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "14-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -47024,6 +47313,23 @@
  },
  {
   "Date": "14-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "14-12-2026",
   "Time": "1920",
   "Dest": "GVA",
   "DestName": "Geneva",
@@ -47935,6 +48241,23 @@
   "Flight": "SN2607",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "15-12-2026",
+  "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -48887,6 +49210,23 @@
   "Flight": "SN3617",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "15-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -50135,6 +50475,23 @@
  },
  {
   "Date": "15-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "15-12-2026",
   "Time": "1915",
   "Dest": "CPH",
   "DestName": "Copenhagen",
@@ -51097,6 +51454,23 @@
   "Flight": "SN3175",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "16-12-2026",
+  "Time": "0705",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -52168,6 +52542,23 @@
   "Flight": "XY962",
   "AirlineCode": "XY",
   "Airline": "Flynas",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "16-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -53603,6 +53994,23 @@
  },
  {
   "Date": "16-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "16-12-2026",
   "Time": "1915",
   "Dest": "CPH",
   "DestName": "Copenhagen",
@@ -54658,6 +55066,23 @@
  {
   "Date": "17-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "17-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -55687,6 +56112,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "17-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -57173,6 +57615,23 @@
  },
  {
   "Date": "17-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "17-12-2026",
   "Time": "1915",
   "Dest": "CPH",
   "DestName": "Copenhagen",
@@ -58364,6 +58823,23 @@
  {
   "Date": "18-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "18-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -59444,6 +59920,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "18-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -61134,6 +61627,23 @@
  },
  {
   "Date": "18-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "18-12-2026",
   "Time": "1915",
   "Dest": "CPH",
   "DestName": "Copenhagen",
@@ -62215,6 +62725,23 @@
   "Flight": "SN3631",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "19-12-2026",
+  "Time": "0635",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -63354,6 +63881,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "19-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -64892,6 +65436,23 @@
  {
   "Date": "19-12-2026",
   "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "19-12-2026",
+  "Time": "1910",
   "Dest": "ARN",
   "DestName": "Stockholm",
   "Next": "",
@@ -65683,6 +66244,23 @@
   "Flight": "SN3245",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "20-12-2026",
+  "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -66652,6 +67230,23 @@
   "Flight": "HO1660",
   "AirlineCode": "HO",
   "Airline": "Juneyao Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "20-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -68241,6 +68836,23 @@
  {
   "Date": "20-12-2026",
   "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "20-12-2026",
+  "Time": "1910",
   "Dest": "MUC",
   "DestName": "Munich",
   "Next": "",
@@ -69414,6 +70026,23 @@
  {
   "Date": "21-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "21-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -70494,6 +71123,23 @@
   "Flight": "XY962",
   "AirlineCode": "XY",
   "Airline": "Flynas",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "21-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -72150,6 +72796,23 @@
  },
  {
   "Date": "21-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "21-12-2026",
   "Time": "1915",
   "Dest": "ADB",
   "DestName": "Izmir",
@@ -73171,6 +73834,23 @@
  {
   "Date": "22-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "22-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -74166,6 +74846,23 @@
   "Flight": "SN3617",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "22-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -75533,6 +76230,23 @@
  },
  {
   "Date": "22-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "22-12-2026",
   "Time": "1920",
   "Dest": "OTP",
   "DestName": "Bucharest",
@@ -76605,6 +77319,23 @@
  {
   "Date": "23-12-2026",
   "Time": "0705",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "23-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -77668,6 +78399,23 @@
   "Flight": "XY962",
   "AirlineCode": "XY",
   "Airline": "Flynas",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "23-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -79103,6 +79851,23 @@
  },
  {
   "Date": "23-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "23-12-2026",
   "Time": "1915",
   "Dest": "ADB",
   "DestName": "Izmir",
@@ -80141,6 +80906,23 @@
  {
   "Date": "24-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "24-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -81119,6 +81901,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "24-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -83932,6 +84731,23 @@
  {
   "Date": "25-12-2026",
   "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "25-12-2026",
+  "Time": "1115",
   "Dest": "EWR",
   "DestName": "Newark",
   "Next": "",
@@ -86057,6 +86873,23 @@
  {
   "Date": "26-12-2026",
   "Time": "0635",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "26-12-2026",
+  "Time": "0635",
   "Dest": "IST",
   "DestName": "Istanbul",
   "Next": "",
@@ -87103,6 +87936,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "26-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -88487,6 +89337,23 @@
  },
  {
   "Date": "26-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "26-12-2026",
   "Time": "1930",
   "Dest": "NDR",
   "DestName": "Nador",
@@ -89296,6 +90163,23 @@
   "Flight": "SN3245",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "27-12-2026",
+  "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -90163,6 +91047,23 @@
   "Flight": "HO1660",
   "AirlineCode": "HO",
   "Airline": "Juneyao Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "27-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -91701,6 +92602,23 @@
  {
   "Date": "27-12-2026",
   "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "27-12-2026",
+  "Time": "1910",
   "Dest": "MUC",
   "DestName": "Munich",
   "Next": "",
@@ -92840,6 +93758,23 @@
  {
   "Date": "28-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "28-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -93869,6 +94804,23 @@
   "Flight": "XY962",
   "AirlineCode": "XY",
   "Airline": "Flynas",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "28-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -95474,6 +96426,23 @@
  },
  {
   "Date": "28-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "28-12-2026",
   "Time": "1915",
   "Dest": "ADB",
   "DestName": "Izmir",
@@ -96461,6 +97430,23 @@
  {
   "Date": "29-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "29-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -97422,6 +98408,23 @@
   "Flight": "SN3617",
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "29-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -98755,6 +99758,23 @@
  },
  {
   "Date": "29-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "29-12-2026",
   "Time": "1920",
   "Dest": "OTP",
   "DestName": "Bucharest",
@@ -99810,6 +100830,23 @@
  {
   "Date": "30-12-2026",
   "Time": "0705",
+  "Dest": "KTT",
+  "DestName": "Kittil\u00e4",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY662",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "30-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -100856,6 +101893,23 @@
   "Flight": "XY962",
   "AirlineCode": "XY",
   "Airline": "Flynas",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "30-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -102257,6 +103311,23 @@
  },
  {
   "Date": "30-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "30-12-2026",
   "Time": "1915",
   "Dest": "ADB",
   "DestName": "Izmir",
@@ -103244,6 +104315,23 @@
  {
   "Date": "31-12-2026",
   "Time": "0705",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1550",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "31-12-2026",
+  "Time": "0705",
   "Dest": "LIN",
   "DestName": "Milan Linate",
   "Next": "",
@@ -104171,6 +105259,23 @@
   "Flight": "3O114",
   "AirlineCode": "3O",
   "Airline": "Air Arabia Maroc",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "31-12-2026",
+  "Time": "1115",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1542",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -105293,6 +106398,23 @@
   "Flight": "EI637",
   "AirlineCode": "EI",
   "Airline": "Aer Lingus",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "31-12-2026",
+  "Time": "1910",
+  "Dest": "HEL",
+  "DestName": "Helsinki",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "AY1546",
+  "AirlineCode": "AY",
+  "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",

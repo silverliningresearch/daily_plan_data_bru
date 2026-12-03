@@ -3126,7 +3126,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "53",
-  "GateStartTime": "1943"
+  "GateStartTime": "2001"
  },
  {
   "Date": "03-12-2026",
@@ -3177,7 +3177,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "9",
-  "GateStartTime": "2045"
+  "GateStartTime": "2057"
  },
  {
   "Date": "03-12-2026",
@@ -3211,7 +3211,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "47",
-  "GateStartTime": "2005"
+  "GateStartTime": "2009"
  },
  {
   "Date": "03-12-2026",
@@ -3228,7 +3228,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "2005"
+  "GateStartTime": "2008"
  },
  {
   "Date": "03-12-2026",
@@ -3245,7 +3245,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "64",
-  "GateStartTime": "1953"
+  "GateStartTime": "2005"
  },
  {
   "Date": "03-12-2026",
@@ -3262,7 +3262,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "70",
-  "GateStartTime": "1900"
+  "GateStartTime": "2003"
  },
  {
   "Date": "03-12-2026",
@@ -3296,7 +3296,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "31",
-  "GateStartTime": "2005"
+  "GateStartTime": "2007"
  },
  {
   "Date": "03-12-2026",
@@ -3313,7 +3313,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "32",
-  "GateStartTime": "2010"
+  "GateStartTime": "2025"
  },
  {
   "Date": "03-12-2026",
@@ -3330,7 +3330,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "56",
-  "GateStartTime": "1910"
+  "GateStartTime": "2008"
  },
  {
   "Date": "03-12-2026",
@@ -3347,7 +3347,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "66",
-  "GateStartTime": "1910"
+  "GateStartTime": "2018"
  },
  {
   "Date": "03-12-2026",
@@ -3364,7 +3364,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "1928"
+  "GateStartTime": "2019"
  },
  {
   "Date": "03-12-2026",
@@ -3381,7 +3381,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "40",
-  "GateStartTime": "2015"
+  "GateStartTime": "2026"
  },
  {
   "Date": "03-12-2026",
@@ -3398,7 +3398,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "2110"
+  "GateStartTime": "2230"
  },
  {
   "Date": "03-12-2026",
@@ -3415,7 +3415,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "48",
-  "GateStartTime": "2020"
+  "GateStartTime": "2036"
  },
  {
   "Date": "03-12-2026",
@@ -3432,7 +3432,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "65",
-  "GateStartTime": "1944"
+  "GateStartTime": "2024"
  },
  {
   "Date": "03-12-2026",
@@ -3449,7 +3449,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "72",
-  "GateStartTime": "2000"
+  "GateStartTime": "2013"
  },
  {
   "Date": "03-12-2026",
@@ -3466,7 +3466,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "62",
-  "GateStartTime": "1949"
+  "GateStartTime": "2013"
  },
  {
   "Date": "03-12-2026",
@@ -3483,7 +3483,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "10",
-  "GateStartTime": "1925"
+  "GateStartTime": "2033"
  },
  {
   "Date": "03-12-2026",
@@ -3500,7 +3500,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "60",
-  "GateStartTime": "2025"
+  "GateStartTime": "2040"
  },
  {
   "Date": "03-12-2026",
@@ -3517,7 +3517,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "58",
-  "GateStartTime": "2025"
+  "GateStartTime": "2030"
  },
  {
   "Date": "03-12-2026",
@@ -3534,7 +3534,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "55",
-  "GateStartTime": "1956"
+  "GateStartTime": "2022"
  },
  {
   "Date": "03-12-2026",
@@ -3551,7 +3551,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "11",
-  "GateStartTime": "2035"
+  "GateStartTime": "2047"
  },
  {
   "Date": "03-12-2026",
@@ -3568,7 +3568,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "51",
-  "GateStartTime": "2100"
+  "GateStartTime": "2129"
  },
  {
   "Date": "03-12-2026",
@@ -3585,7 +3585,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "14",
-  "GateStartTime": "2030"
+  "GateStartTime": "2020"
  },
  {
   "Date": "03-12-2026",
@@ -3602,7 +3602,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "5",
-  "GateStartTime": "1902"
+  "GateStartTime": "2035"
  },
  {
   "Date": "03-12-2026",
@@ -3619,11 +3619,11 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "49",
-  "GateStartTime": "2110"
+  "GateStartTime": "2139"
  },
  {
   "Date": "03-12-2026",
-  "Time": "2230",
+  "Time": "2259",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3636,11 +3636,11 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "28",
-  "GateStartTime": "2055"
+  "GateStartTime": "2124"
  },
  {
   "Date": "03-12-2026",
-  "Time": "2230",
+  "Time": "2259",
   "Dest": "BKK",
   "DestName": "Bangkok",
   "Next": "",
@@ -3653,11 +3653,11 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "1",
-  "GateStartTime": "2055"
+  "GateStartTime": "2124"
  },
  {
   "Date": "03-12-2026",
-  "Time": "2230",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3674,7 +3674,7 @@
  },
  {
   "Date": "03-12-2026",
-  "Time": "2230",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3703,7 +3703,7 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "11",
+  "GateNumber": "9",
   "GateStartTime": "0510"
  },
  {
@@ -3772,7 +3772,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "30",
-  "GateStartTime": "0520"
+  "GateStartTime": "0420"
  },
  {
   "Date": "04-12-2026",
@@ -3806,7 +3806,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "46",
-  "GateStartTime": "0530"
+  "GateStartTime": "0430"
  },
  {
   "Date": "04-12-2026",
@@ -3823,7 +3823,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "44",
-  "GateStartTime": "0535"
+  "GateStartTime": "0435"
  },
  {
   "Date": "04-12-2026",
@@ -3857,7 +3857,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "0545"
+  "GateStartTime": "0445"
  },
  {
   "Date": "04-12-2026",
@@ -3890,8 +3890,8 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "9",
-  "GateStartTime": "0450"
+  "GateNumber": "11",
+  "GateStartTime": "0550"
  },
  {
   "Date": "04-12-2026",
@@ -3908,7 +3908,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "33",
-  "GateStartTime": "0550"
+  "GateStartTime": "0450"
  },
  {
   "Date": "04-12-2026",
@@ -3924,7 +3924,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "60",
+  "GateNumber": "52",
   "GateStartTime": "0555"
  },
  {
@@ -3959,7 +3959,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "33",
-  "GateStartTime": "0605"
+  "GateStartTime": "0505"
  },
  {
   "Date": "04-12-2026",
@@ -3975,7 +3975,7 @@
   "Airline": "Iberia",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "55",
+  "GateNumber": "51",
   "GateStartTime": "0615"
  },
  {
@@ -3992,8 +3992,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "54",
-  "GateStartTime": "0615"
+  "GateNumber": "60",
+  "GateStartTime": "0515"
  },
  {
   "Date": "04-12-2026",
@@ -4026,7 +4026,7 @@
   "Airline": "Finnair",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "51",
+  "GateNumber": "55",
   "GateStartTime": "0620"
  },
  {
@@ -4043,8 +4043,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "52",
-  "GateStartTime": "0530"
+  "GateNumber": "54",
+  "GateStartTime": "0520"
  },
  {
   "Date": "04-12-2026",
@@ -4281,7 +4281,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "33",
+  "GateNumber": "38",
   "GateStartTime": "0855"
  },
  {
@@ -4349,7 +4349,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "55",
+  "GateNumber": "33",
   "GateStartTime": "0905"
  },
  {
@@ -4366,7 +4366,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "31",
+  "GateNumber": "55",
   "GateStartTime": "0905"
  },
  {
@@ -4486,7 +4486,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "50",
-  "GateStartTime": "0915"
+  "GateStartTime": "0815"
  },
  {
   "Date": "04-12-2026",
@@ -5675,7 +5675,7 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "43",
+  "GateNumber": "38",
   "GateStartTime": "1320"
  },
  {
@@ -10367,8 +10367,8 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "65",
-  "GateStartTime": "0525"
+  "GateNumber": "74",
+  "GateStartTime": "0425"
  },
  {
   "Date": "06-12-2026",

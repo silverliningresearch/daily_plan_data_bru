@@ -2633,7 +2633,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "27",
-  "GateStartTime": "2050"
+  "GateStartTime": "2053"
  },
  {
   "Date": "08-12-2026",
@@ -2939,7 +2939,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "65",
-  "GateStartTime": "1955"
+  "GateStartTime": "2011"
  },
  {
   "Date": "08-12-2026",
@@ -2956,7 +2956,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "51",
-  "GateStartTime": "1949"
+  "GateStartTime": "2012"
  },
  {
   "Date": "08-12-2026",
@@ -2973,7 +2973,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "43",
-  "GateStartTime": "1926"
+  "GateStartTime": "2007"
  },
  {
   "Date": "08-12-2026",
@@ -3007,7 +3007,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "58",
-  "GateStartTime": "2010"
+  "GateStartTime": "2009"
  },
  {
   "Date": "08-12-2026",
@@ -3024,7 +3024,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "67",
-  "GateStartTime": "1918"
+  "GateStartTime": "2020"
  },
  {
   "Date": "08-12-2026",
@@ -3041,7 +3041,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "33",
-  "GateStartTime": "2020"
+  "GateStartTime": "2021"
  },
  {
   "Date": "08-12-2026",
@@ -3057,8 +3057,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "62",
-  "GateStartTime": "2038"
+  "GateNumber": "42",
+  "GateStartTime": "2111"
  },
  {
   "Date": "08-12-2026",
@@ -3075,7 +3075,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "60",
-  "GateStartTime": "2020"
+  "GateStartTime": "2019"
  },
  {
   "Date": "08-12-2026",
@@ -3092,7 +3092,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "53",
-  "GateStartTime": "1954"
+  "GateStartTime": "2030"
  },
  {
   "Date": "08-12-2026",
@@ -3109,7 +3109,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "44",
-  "GateStartTime": "1920"
+  "GateStartTime": "2101"
  },
  {
   "Date": "08-12-2026",
@@ -3126,7 +3126,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "49",
-  "GateStartTime": "1957"
+  "GateStartTime": "2030"
  },
  {
   "Date": "08-12-2026",
@@ -3143,7 +3143,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "11",
-  "GateStartTime": "2025"
+  "GateStartTime": "2020"
  },
  {
   "Date": "08-12-2026",
@@ -3160,7 +3160,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "66",
-  "GateStartTime": "2025"
+  "GateStartTime": "2016"
  },
  {
   "Date": "08-12-2026",
@@ -3176,8 +3176,8 @@
   "Airline": "Swiss",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "63",
-  "GateStartTime": "2030"
+  "GateNumber": "62",
+  "GateStartTime": "2043"
  },
  {
   "Date": "08-12-2026",
@@ -3194,7 +3194,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "19",
-  "GateStartTime": "2030"
+  "GateStartTime": "2040"
  },
  {
   "Date": "08-12-2026",
@@ -3211,7 +3211,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "5",
-  "GateStartTime": "1924"
+  "GateStartTime": "2029"
  },
  {
   "Date": "08-12-2026",
@@ -3228,7 +3228,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "9",
-  "GateStartTime": "2105"
+  "GateStartTime": "2048"
  },
  {
   "Date": "08-12-2026",
@@ -3245,7 +3245,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "2110"
+  "GateStartTime": "2140"
  },
  {
   "Date": "08-12-2026",
@@ -3283,7 +3283,7 @@
  },
  {
   "Date": "08-12-2026",
-  "Time": "2300",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3300,7 +3300,7 @@
  },
  {
   "Date": "08-12-2026",
-  "Time": "2300",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3482,7 +3482,7 @@
   "Airline": "Turkish Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "37",
+  "GateNumber": "15",
   "GateStartTime": "0550"
  },
  {
@@ -3517,7 +3517,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "50",
-  "GateStartTime": "0600"
+  "GateStartTime": "0500"
  },
  {
   "Date": "09-12-2026",
@@ -3568,7 +3568,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "55",
-  "GateStartTime": "0615"
+  "GateStartTime": "0515"
  },
  {
   "Date": "09-12-2026",
@@ -3585,7 +3585,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "46",
-  "GateStartTime": "0615"
+  "GateStartTime": "0515"
  },
  {
   "Date": "09-12-2026",
@@ -3755,7 +3755,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "0840"
+  "GateStartTime": "0844"
  },
  {
   "Date": "09-12-2026",
@@ -3924,7 +3924,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "32",
+  "GateNumber": "31",
   "GateStartTime": "0805"
  },
  {
@@ -4162,7 +4162,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "19",
+  "GateNumber": "14",
   "GateStartTime": "0925"
  },
  {
@@ -4196,7 +4196,7 @@
   "Airline": "Transavia Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "31",
+  "GateNumber": "32",
   "GateStartTime": "0835"
  },
  {
@@ -5103,23 +5103,6 @@
  {
   "Date": "09-12-2026",
   "Time": "1400",
-  "Dest": "LHR",
-  "DestName": "London LHR",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "N",
-  "FlightType": "J",
-  "Flight": "BA391",
-  "AirlineCode": "BA",
-  "Airline": "British Airways",
-  "A_D": "D",
-  "GateZone": "B",
-  "GateNumber": "38",
-  "GateStartTime": "1315"
- },
- {
-  "Date": "09-12-2026",
-  "Time": "1400",
   "Dest": "ALC",
   "DestName": "Alicante",
   "Next": "",
@@ -5557,7 +5540,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "1515"
+  "GateStartTime": "1415"
  },
  {
   "Date": "09-12-2026",
@@ -7376,7 +7359,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "32",
-  "GateStartTime": "0900"
+  "GateStartTime": "0830"
  },
  {
   "Date": "10-12-2026",
@@ -11269,7 +11252,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "42",
-  "GateStartTime": "0915"
+  "GateStartTime": "0815"
  },
  {
   "Date": "11-12-2026",

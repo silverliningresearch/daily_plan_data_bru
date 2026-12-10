@@ -2876,23 +2876,6 @@
  {
   "Date": "10-12-2026",
   "Time": "1920",
-  "Dest": "ARN",
-  "DestName": "Stockholm",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "SK1590",
-  "AirlineCode": "SK",
-  "Airline": "SAS",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "51",
-  "GateStartTime": "1839"
- },
- {
-  "Date": "10-12-2026",
-  "Time": "1920",
   "Dest": "GVA",
   "DestName": "Geneva",
   "Next": "",
@@ -3058,7 +3041,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "38",
-  "GateStartTime": "2020"
+  "GateStartTime": "2021"
  },
  {
   "Date": "10-12-2026",
@@ -3092,7 +3075,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "37",
-  "GateStartTime": "2010"
+  "GateStartTime": "2011"
  },
  {
   "Date": "10-12-2026",
@@ -3130,23 +3113,6 @@
  },
  {
   "Date": "10-12-2026",
-  "Time": "2000",
-  "Dest": "ARN",
-  "DestName": "Stockholm",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "SK1590A",
-  "AirlineCode": "SK",
-  "Airline": "SAS",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "51",
-  "GateStartTime": "1915"
- },
- {
-  "Date": "10-12-2026",
   "Time": "2010",
   "Dest": "TLL",
   "DestName": "Tallinn",
@@ -3177,7 +3143,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "30",
-  "GateStartTime": "2010"
+  "GateStartTime": "2028"
  },
  {
   "Date": "10-12-2026",
@@ -3262,7 +3228,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "35",
-  "GateStartTime": "2030"
+  "GateStartTime": "2031"
  },
  {
   "Date": "10-12-2026",
@@ -3381,7 +3347,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "42",
-  "GateStartTime": "1900"
+  "GateStartTime": "2008"
  },
  {
   "Date": "10-12-2026",
@@ -3398,7 +3364,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "33",
-  "GateStartTime": "2005"
+  "GateStartTime": "2002"
  },
  {
   "Date": "10-12-2026",
@@ -3415,7 +3381,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "31",
-  "GateStartTime": "2005"
+  "GateStartTime": "2021"
  },
  {
   "Date": "10-12-2026",
@@ -3432,7 +3398,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "32",
-  "GateStartTime": "2025"
+  "GateStartTime": "2014"
  },
  {
   "Date": "10-12-2026",
@@ -3449,7 +3415,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "66",
-  "GateStartTime": "1910"
+  "GateStartTime": "2007"
  },
  {
   "Date": "10-12-2026",
@@ -3466,7 +3432,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "1936"
+  "GateStartTime": "2017"
  },
  {
   "Date": "10-12-2026",
@@ -3483,7 +3449,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "68",
-  "GateStartTime": "1944"
+  "GateStartTime": "2019"
  },
  {
   "Date": "10-12-2026",
@@ -3500,7 +3466,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "46",
-  "GateStartTime": "1953"
+  "GateStartTime": "2017"
  },
  {
   "Date": "10-12-2026",
@@ -3516,8 +3482,8 @@
   "Airline": "EasyJet Europe",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "34",
-  "GateStartTime": "2150"
+  "GateNumber": "72",
+  "GateStartTime": "2210"
  },
  {
   "Date": "10-12-2026",
@@ -3534,7 +3500,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "62",
-  "GateStartTime": "2020"
+  "GateStartTime": "2015"
  },
  {
   "Date": "10-12-2026",
@@ -3551,7 +3517,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "44",
-  "GateStartTime": "2020"
+  "GateStartTime": "2034"
  },
  {
   "Date": "10-12-2026",
@@ -3568,7 +3534,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "54",
-  "GateStartTime": "2020"
+  "GateStartTime": "2029"
  },
  {
   "Date": "10-12-2026",
@@ -3585,7 +3551,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "64",
-  "GateStartTime": "1952"
+  "GateStartTime": "2027"
  },
  {
   "Date": "10-12-2026",
@@ -3602,7 +3568,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "30",
-  "GateStartTime": "2025"
+  "GateStartTime": "2029"
  },
  {
   "Date": "10-12-2026",
@@ -3619,7 +3585,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "40",
-  "GateStartTime": "1946"
+  "GateStartTime": "2027"
  },
  {
   "Date": "10-12-2026",
@@ -3636,7 +3602,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "10",
-  "GateStartTime": "1925"
+  "GateStartTime": "2002"
  },
  {
   "Date": "10-12-2026",
@@ -3653,7 +3619,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "47",
-  "GateStartTime": "2025"
+  "GateStartTime": "2034"
  },
  {
   "Date": "10-12-2026",
@@ -3669,8 +3635,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "53",
-  "GateStartTime": "2025"
+  "GateNumber": "63",
+  "GateStartTime": "2034"
  },
  {
   "Date": "10-12-2026",
@@ -3687,7 +3653,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "9",
-  "GateStartTime": "2030"
+  "GateStartTime": "2017"
  },
  {
   "Date": "10-12-2026",
@@ -3704,7 +3670,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "55",
-  "GateStartTime": "2030"
+  "GateStartTime": "2051"
  },
  {
   "Date": "10-12-2026",
@@ -3721,7 +3687,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "29",
-  "GateStartTime": "2030"
+  "GateStartTime": "2029"
  },
  {
   "Date": "10-12-2026",
@@ -3738,7 +3704,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "5",
-  "GateStartTime": "1918"
+  "GateStartTime": "2036"
  },
  {
   "Date": "10-12-2026",
@@ -3755,7 +3721,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "2110"
+  "GateStartTime": "2126"
  },
  {
   "Date": "10-12-2026",
@@ -3793,7 +3759,7 @@
  },
  {
   "Date": "10-12-2026",
-  "Time": "2300",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3810,7 +3776,7 @@
  },
  {
   "Date": "10-12-2026",
-  "Time": "2300",
+  "Time": "2359",
   "Dest": "AMS",
   "DestName": "Amsterdam",
   "Next": "",
@@ -3992,8 +3958,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "53",
-  "GateStartTime": "0545"
+  "GateNumber": "67",
+  "GateStartTime": "0445"
  },
  {
   "Date": "11-12-2026",
@@ -4027,7 +3993,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "11",
-  "GateStartTime": "0550"
+  "GateStartTime": "0450"
  },
  {
   "Date": "11-12-2026",
@@ -4060,8 +4026,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "54",
-  "GateStartTime": "0555"
+  "GateNumber": "53",
+  "GateStartTime": "0455"
  },
  {
   "Date": "11-12-2026",
@@ -4077,7 +4043,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "69",
+  "GateNumber": "60",
   "GateStartTime": "0600"
  },
  {
@@ -4095,7 +4061,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "31",
-  "GateStartTime": "0530"
+  "GateStartTime": "0505"
  },
  {
   "Date": "11-12-2026",
@@ -4128,8 +4094,8 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "60",
-  "GateStartTime": "0615"
+  "GateNumber": "69",
+  "GateStartTime": "0600"
  },
  {
   "Date": "11-12-2026",
@@ -4180,7 +4146,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "33",
-  "GateStartTime": "0645"
+  "GateStartTime": "0545"
  },
  {
   "Date": "11-12-2026",
@@ -4316,7 +4282,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "0840"
+  "GateStartTime": "0844"
  },
  {
   "Date": "11-12-2026",
@@ -4418,7 +4384,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "56",
-  "GateStartTime": "0855"
+  "GateStartTime": "0755"
  },
  {
   "Date": "11-12-2026",
@@ -4435,7 +4401,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "48",
-  "GateStartTime": "0855"
+  "GateStartTime": "0800"
  },
  {
   "Date": "11-12-2026",
@@ -4774,7 +4740,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "29",
+  "GateNumber": "33",
   "GateStartTime": "0925"
  },
  {
@@ -5420,7 +5386,7 @@
   "Airline": "Air China",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "5",
+  "GateNumber": "29",
   "GateStartTime": "1030"
  },
  {
@@ -5607,7 +5573,7 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "29",
+  "GateNumber": "36",
   "GateStartTime": "1130"
  },
  {

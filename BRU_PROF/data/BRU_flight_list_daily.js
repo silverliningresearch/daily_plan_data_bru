@@ -491,7 +491,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "47",
-  "GateStartTime": "0835"
+  "GateStartTime": "0832"
  },
  {
   "Date": "14-12-2026",
@@ -508,7 +508,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "0848"
+  "GateStartTime": "0842"
  },
  {
   "Date": "14-12-2026",
@@ -525,7 +525,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "43",
-  "GateStartTime": "0840"
+  "GateStartTime": "0819"
  },
  {
   "Date": "14-12-2026",
@@ -542,7 +542,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "0850"
+  "GateStartTime": "0834"
  },
  {
   "Date": "14-12-2026",
@@ -559,7 +559,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "51",
-  "GateStartTime": "0855"
+  "GateStartTime": "0916"
  },
  {
   "Date": "14-12-2026",
@@ -576,7 +576,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "33",
-  "GateStartTime": "0855"
+  "GateStartTime": "0851"
  },
  {
   "Date": "14-12-2026",
@@ -593,7 +593,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "38",
-  "GateStartTime": "0855"
+  "GateStartTime": "0905"
  },
  {
   "Date": "14-12-2026",
@@ -610,7 +610,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "45",
-  "GateStartTime": "0900"
+  "GateStartTime": "0902"
  },
  {
   "Date": "14-12-2026",
@@ -627,7 +627,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "36",
-  "GateStartTime": "0900"
+  "GateStartTime": "0856"
  },
  {
   "Date": "14-12-2026",
@@ -644,7 +644,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "46",
-  "GateStartTime": "0905"
+  "GateStartTime": "0838"
  },
  {
   "Date": "14-12-2026",
@@ -661,7 +661,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "32",
-  "GateStartTime": "0905"
+  "GateStartTime": "0845"
  },
  {
   "Date": "14-12-2026",
@@ -678,7 +678,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "44",
-  "GateStartTime": "0905"
+  "GateStartTime": "0900"
  },
  {
   "Date": "14-12-2026",
@@ -695,7 +695,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "50",
-  "GateStartTime": "0805"
+  "GateStartTime": "0856"
  },
  {
   "Date": "14-12-2026",
@@ -712,7 +712,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "55",
-  "GateStartTime": "0905"
+  "GateStartTime": "0900"
  },
  {
   "Date": "14-12-2026",
@@ -729,7 +729,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "31",
-  "GateStartTime": "0810"
+  "GateStartTime": "0858"
  },
  {
   "Date": "14-12-2026",
@@ -746,7 +746,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "7",
-  "GateStartTime": "0910"
+  "GateStartTime": "0854"
  },
  {
   "Date": "14-12-2026",
@@ -763,7 +763,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "34",
-  "GateStartTime": "0915"
+  "GateStartTime": "0855"
  },
  {
   "Date": "14-12-2026",
@@ -780,7 +780,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "48",
-  "GateStartTime": "0915"
+  "GateStartTime": "0910"
  },
  {
   "Date": "14-12-2026",
@@ -797,7 +797,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "56",
-  "GateStartTime": "0915"
+  "GateStartTime": "0903"
  },
  {
   "Date": "14-12-2026",
@@ -814,7 +814,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "40",
-  "GateStartTime": "0915"
+  "GateStartTime": "0913"
  },
  {
   "Date": "14-12-2026",
@@ -831,7 +831,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "42",
-  "GateStartTime": "0915"
+  "GateStartTime": "0910"
  },
  {
   "Date": "14-12-2026",
@@ -848,7 +848,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "53",
-  "GateStartTime": "0920"
+  "GateStartTime": "0908"
  },
  {
   "Date": "14-12-2026",
@@ -865,7 +865,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "49",
-  "GateStartTime": "0920"
+  "GateStartTime": "0929"
  },
  {
   "Date": "14-12-2026",
@@ -882,7 +882,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "58",
-  "GateStartTime": "0920"
+  "GateStartTime": "0906"
  },
  {
   "Date": "14-12-2026",
@@ -916,7 +916,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "11",
-  "GateStartTime": "0925"
+  "GateStartTime": "0911"
  },
  {
   "Date": "14-12-2026",
@@ -933,7 +933,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "30",
-  "GateStartTime": "0736"
+  "GateStartTime": "0850"
  },
  {
   "Date": "14-12-2026",
@@ -984,7 +984,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "59",
-  "GateStartTime": "0930"
+  "GateStartTime": "0946"
  },
  {
   "Date": "14-12-2026",
@@ -1001,7 +1001,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "36",
-  "GateStartTime": "0935"
+  "GateStartTime": "0930"
  },
  {
   "Date": "14-12-2026",
@@ -1018,7 +1018,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "9",
-  "GateStartTime": "0940"
+  "GateStartTime": "0935"
  },
  {
   "Date": "14-12-2026",
@@ -1035,7 +1035,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "38",
-  "GateStartTime": "0840"
+  "GateStartTime": "0910"
  },
  {
   "Date": "14-12-2026",
@@ -1052,7 +1052,7 @@
   "A_D": "D",
   "GateZone": "T",
   "GateNumber": "61",
-  "GateStartTime": "0800"
+  "GateStartTime": "0820"
  },
  {
   "Date": "14-12-2026",
@@ -1085,8 +1085,8 @@
   "Airline": "SAS",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "45",
-  "GateStartTime": "0950"
+  "GateNumber": "47",
+  "GateStartTime": "0933"
  },
  {
   "Date": "14-12-2026",
@@ -1103,7 +1103,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "31",
-  "GateStartTime": "0955"
+  "GateStartTime": "0940"
  },
  {
   "Date": "14-12-2026",
@@ -1120,7 +1120,7 @@
   "A_D": "D",
   "GateZone": "T",
   "GateNumber": "65",
-  "GateStartTime": "0755"
+  "GateStartTime": "0907"
  },
  {
   "Date": "14-12-2026",
@@ -1136,8 +1136,8 @@
   "Airline": "LOT Polish Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "47",
-  "GateStartTime": "1000"
+  "GateNumber": "46",
+  "GateStartTime": "0949"
  },
  {
   "Date": "14-12-2026",
@@ -1154,7 +1154,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "57",
-  "GateStartTime": "1000"
+  "GateStartTime": "0936"
  },
  {
   "Date": "14-12-2026",
@@ -1171,7 +1171,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "54",
-  "GateStartTime": "1000"
+  "GateStartTime": "0943"
  },
  {
   "Date": "14-12-2026",
@@ -1188,7 +1188,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "60",
-  "GateStartTime": "1000"
+  "GateStartTime": "0949"
  },
  {
   "Date": "14-12-2026",
@@ -1205,7 +1205,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "10",
-  "GateStartTime": "0805"
+  "GateStartTime": "0859"
  },
  {
   "Date": "14-12-2026",
@@ -1222,7 +1222,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "34",
-  "GateStartTime": "1005"
+  "GateStartTime": "0942"
  },
  {
   "Date": "14-12-2026",
@@ -1256,7 +1256,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "50",
-  "GateStartTime": "1015"
+  "GateStartTime": "1025"
  },
  {
   "Date": "14-12-2026",
@@ -1273,7 +1273,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "52",
-  "GateStartTime": "1020"
+  "GateStartTime": "1000"
  },
  {
   "Date": "14-12-2026",
@@ -1307,7 +1307,7 @@
   "A_D": "D",
   "GateZone": "T",
   "GateNumber": "72",
-  "GateStartTime": "0825"
+  "GateStartTime": "0911"
  },
  {
   "Date": "14-12-2026",
@@ -1324,7 +1324,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "40",
-  "GateStartTime": "1025"
+  "GateStartTime": "0956"
  },
  {
   "Date": "14-12-2026",
@@ -1341,7 +1341,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "33",
-  "GateStartTime": "1015"
+  "GateStartTime": "0930"
  },
  {
   "Date": "14-12-2026",
@@ -1362,74 +1362,6 @@
  },
  {
   "Date": "14-12-2026",
-  "Time": "1100",
-  "Dest": "AMS",
-  "DestName": "Amsterdam",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "T0F020",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "28",
-  "GateStartTime": "0925"
- },
- {
-  "Date": "14-12-2026",
-  "Time": "1100",
-  "Dest": "BKK",
-  "DestName": "Bangkok",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "N",
-  "FlightType": "J",
-  "Flight": "T0F022",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "B",
-  "GateNumber": "1",
-  "GateStartTime": "0925"
- },
- {
-  "Date": "14-12-2026",
-  "Time": "1100",
-  "Dest": "AMS",
-  "DestName": "Amsterdam",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "T0F081",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "30",
-  "GateStartTime": "0000"
- },
- {
-  "Date": "14-12-2026",
-  "Time": "1100",
-  "Dest": "AMS",
-  "DestName": "Amsterdam",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "T0F082",
-  "AirlineCode": "T0F",
-  "Airline": "Test Company BAC",
-  "A_D": "D",
-  "GateZone": "A",
-  "GateNumber": "30",
-  "GateStartTime": "0000"
- },
- {
-  "Date": "14-12-2026",
   "Time": "1105",
   "Dest": "ABJ",
   "DestName": "Abidjan",
@@ -1443,7 +1375,7 @@
   "A_D": "D",
   "GateZone": "T",
   "GateNumber": "64",
-  "GateStartTime": "0835"
+  "GateStartTime": "0909"
  },
  {
   "Date": "14-12-2026",
@@ -1494,7 +1426,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "43",
-  "GateStartTime": "1030"
+  "GateStartTime": "0934"
  },
  {
   "Date": "14-12-2026",
@@ -1510,8 +1442,8 @@
   "Airline": "Tunisair",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "27",
-  "GateStartTime": "1030"
+  "GateNumber": "29",
+  "GateStartTime": "1055"
  },
  {
   "Date": "14-12-2026",
@@ -1528,7 +1460,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "40",
-  "GateStartTime": "0945"
+  "GateStartTime": "0936"
  },
  {
   "Date": "14-12-2026",
@@ -1545,7 +1477,7 @@
   "A_D": "D",
   "GateZone": "B",
   "GateNumber": "14",
-  "GateStartTime": "0850"
+  "GateStartTime": "0951"
  },
  {
   "Date": "14-12-2026",
@@ -1561,7 +1493,7 @@
   "Airline": "SAS",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "45",
+  "GateNumber": "55",
   "GateStartTime": "1045"
  },
  {
@@ -1629,7 +1561,7 @@
   "Airline": "Middle East Airlines",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "29",
+  "GateNumber": "27",
   "GateStartTime": "1055"
  },
  {
@@ -1646,7 +1578,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "46",
+  "GateNumber": "48",
   "GateStartTime": "1055"
  },
  {
@@ -1698,7 +1630,7 @@
   "A_D": "D",
   "GateZone": "T",
   "GateNumber": "74",
-  "GateStartTime": "0920"
+  "GateStartTime": "0957"
  },
  {
   "Date": "14-12-2026",
@@ -1715,7 +1647,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "49",
-  "GateStartTime": "1105"
+  "GateStartTime": "1115"
  },
  {
   "Date": "14-12-2026",
@@ -1731,7 +1663,7 @@
   "Airline": "AEGEAN",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "51",
+  "GateNumber": "54",
   "GateStartTime": "1110"
  },
  {
@@ -1833,7 +1765,7 @@
   "Airline": "TAROM",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "55",
+  "GateNumber": "45",
   "GateStartTime": "1120"
  },
  {
@@ -1901,7 +1833,7 @@
   "Airline": "Iberia",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "59",
+  "GateNumber": "46",
   "GateStartTime": "1125"
  },
  {
@@ -1936,7 +1868,7 @@
   "A_D": "D",
   "GateZone": "T",
   "GateNumber": "61",
-  "GateStartTime": "1100"
+  "GateStartTime": "1030"
  },
  {
   "Date": "14-12-2026",
@@ -1953,7 +1885,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "43",
-  "GateStartTime": "1155"
+  "GateStartTime": "1206"
  },
  {
   "Date": "14-12-2026",
@@ -1988,6 +1920,74 @@
   "GateZone": "B",
   "GateNumber": "10",
   "GateStartTime": "1250"
+ },
+ {
+  "Date": "14-12-2026",
+  "Time": "1300",
+  "Dest": "AMS",
+  "DestName": "Amsterdam",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "T0F020",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "A",
+  "GateNumber": "28",
+  "GateStartTime": "1125"
+ },
+ {
+  "Date": "14-12-2026",
+  "Time": "1300",
+  "Dest": "BKK",
+  "DestName": "Bangkok",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "N",
+  "FlightType": "J",
+  "Flight": "T0F022",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "B",
+  "GateNumber": "1",
+  "GateStartTime": "1125"
+ },
+ {
+  "Date": "14-12-2026",
+  "Time": "1300",
+  "Dest": "AMS",
+  "DestName": "Amsterdam",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "T0F081",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "A",
+  "GateNumber": "30",
+  "GateStartTime": "0000"
+ },
+ {
+  "Date": "14-12-2026",
+  "Time": "1300",
+  "Dest": "AMS",
+  "DestName": "Amsterdam",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "S",
+  "FlightType": "J",
+  "Flight": "T0F082",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "A",
+  "GateNumber": "30",
+  "GateStartTime": "0000"
  },
  {
   "Date": "14-12-2026",
@@ -2909,6 +2909,23 @@
  },
  {
   "Date": "14-12-2026",
+  "Time": "1800",
+  "Dest": "BAG",
+  "DestName": "Baguio",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "N",
+  "FlightType": "J",
+  "Flight": "T0F9001",
+  "AirlineCode": "T0F",
+  "Airline": "Test Company BAC",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "14-12-2026",
   "Time": "1820",
   "Dest": "VLC",
   "DestName": "Valencia",
@@ -3227,7 +3244,7 @@
   "Airline": "LOT Polish Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "55",
+  "GateNumber": "54",
   "GateStartTime": "1910"
  },
  {
@@ -3244,7 +3261,7 @@
   "Airline": "Austrian",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "59",
+  "GateNumber": "55",
   "GateStartTime": "1910"
  },
  {
@@ -3993,7 +4010,7 @@
   "A_D": "D",
   "GateZone": "A",
   "GateNumber": "59",
-  "GateStartTime": "0515"
+  "GateStartTime": "0615"
  },
  {
   "Date": "15-12-2026",
@@ -6950,7 +6967,7 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "43",
+  "GateNumber": "65",
   "GateStartTime": "0515"
  },
  {
@@ -7205,7 +7222,7 @@
   "Airline": "Brussels Airlines",
   "A_D": "D",
   "GateZone": "A",
-  "GateNumber": "66",
+  "GateNumber": "56",
   "GateStartTime": "0615"
  },
  {
@@ -7324,7 +7341,7 @@
   "Airline": "TUI fly",
   "A_D": "D",
   "GateZone": "B",
-  "GateNumber": "17",
+  "GateNumber": "7",
   "GateStartTime": "0715"
  },
  {
@@ -8479,9 +8496,9 @@
   "AirlineCode": "SN",
   "Airline": "Brussels Airlines",
   "A_D": "D",
-  "GateZone": "",
-  "GateNumber": "",
-  "GateStartTime": null
+  "GateZone": "A",
+  "GateNumber": "47",
+  "GateStartTime": "1055"
  },
  {
   "Date": "16-12-2026",
@@ -27763,23 +27780,6 @@
  },
  {
   "Date": "21-12-2026",
-  "Time": "1435",
-  "Dest": "CAI",
-  "DestName": "Cairo",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "N",
-  "FlightType": "J",
-  "Flight": "MS726",
-  "AirlineCode": "MS",
-  "Airline": "Egyptair",
-  "A_D": "D",
-  "GateZone": "",
-  "GateNumber": "",
-  "GateStartTime": null
- },
- {
-  "Date": "21-12-2026",
   "Time": "1445",
   "Dest": "AMS",
   "DestName": "Amsterdam",
@@ -27824,6 +27824,23 @@
   "Flight": "EK184",
   "AirlineCode": "EK",
   "Airline": "Emirates",
+  "A_D": "D",
+  "GateZone": "",
+  "GateNumber": "",
+  "GateStartTime": null
+ },
+ {
+  "Date": "21-12-2026",
+  "Time": "1450",
+  "Dest": "CAI",
+  "DestName": "Cairo",
+  "Next": "",
+  "NextName": "",
+  "Schengen": "N",
+  "FlightType": "J",
+  "Flight": "MS726",
+  "AirlineCode": "MS",
+  "Airline": "Egyptair",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -33663,23 +33680,6 @@
  {
   "Date": "23-12-2026",
   "Time": "0955",
-  "Dest": "TLL",
-  "DestName": "Tallinn",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "BT852",
-  "AirlineCode": "BT",
-  "Airline": "Air Baltic",
-  "A_D": "D",
-  "GateZone": "",
-  "GateNumber": "",
-  "GateStartTime": null
- },
- {
-  "Date": "23-12-2026",
-  "Time": "0955",
   "Dest": "AUH",
   "DestName": "Abu Dhabi",
   "Next": "",
@@ -38942,23 +38942,6 @@
   "Flight": "A3623",
   "AirlineCode": "A3",
   "Airline": "AEGEAN",
-  "A_D": "D",
-  "GateZone": "",
-  "GateNumber": "",
-  "GateStartTime": null
- },
- {
-  "Date": "24-12-2026",
-  "Time": "2010",
-  "Dest": "TLL",
-  "DestName": "Tallinn",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "BT854",
-  "AirlineCode": "BT",
-  "Airline": "Air Baltic",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
@@ -48605,23 +48588,6 @@
  },
  {
   "Date": "27-12-2026",
-  "Time": "2010",
-  "Dest": "TLL",
-  "DestName": "Tallinn",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "BT854",
-  "AirlineCode": "BT",
-  "Airline": "Air Baltic",
-  "A_D": "D",
-  "GateZone": "",
-  "GateNumber": "",
-  "GateStartTime": null
- },
- {
-  "Date": "27-12-2026",
   "Time": "2015",
   "Dest": "LIN",
   "DestName": "Milan Linate",
@@ -57115,23 +57081,6 @@
   "Flight": "XQ1457",
   "AirlineCode": "XQ",
   "Airline": "Sun Express",
-  "A_D": "D",
-  "GateZone": "",
-  "GateNumber": "",
-  "GateStartTime": null
- },
- {
-  "Date": "30-12-2026",
-  "Time": "0955",
-  "Dest": "TLL",
-  "DestName": "Tallinn",
-  "Next": "",
-  "NextName": "",
-  "Schengen": "S",
-  "FlightType": "J",
-  "Flight": "BT852",
-  "AirlineCode": "BT",
-  "Airline": "Air Baltic",
   "A_D": "D",
   "GateZone": "",
   "GateNumber": "",
